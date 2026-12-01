@@ -1,6 +1,6 @@
 /* Network-first service worker: always serves fresh content when online,
    falls back to the cached copy when offline. Bump VERSION to purge old caches. */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const CACHE = `portfolio-${VERSION}`;
 const ASSETS = [
   './',
@@ -9,8 +9,7 @@ const ASSETS = [
   'js/main.js',
   'images/profile.jpg',
   'images/icon-192.png',
-  'images/icon-512.png',
-  'resume.pdf'
+  'images/icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {
