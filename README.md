@@ -16,7 +16,6 @@ js/main.js            theme toggle, typing effect, scroll reveal, active-section
 manifest.webmanifest  app install metadata
 sw.js                 service worker (network-first, offline fallback)
 images/               profile photo and app icons
-resume.pdf            downloadable CV
 ```
 
 ## Run locally
